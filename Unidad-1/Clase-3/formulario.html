@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de sesión</title>
+</head>
+<body>
+    <h1>Inicio de sesión</h1>
+    <form>
+        <!-- Nombre de usario -->
+         <div>
+            <label for="usuario">Escribe tu usuario</label>
+            <input type="text" id="usuario" required placeholder="Hola Mundo">
+        </div>
+        <!-- contraseña -->
+         <div>
+            <label for="contraseña">Escribe la contraseña</label>
+            <input type="password" id="contraseña" required minlength="10" maxlength="12" placeholder="Hola Mundo">
+         </div>
+         <!-- si escribo un boton dentro de un formulario se sobre entiende que es de enviar -->
+          <div>
+            <button type="submit">enviar</button>
+          </div>
+          <div>
+            <label for="region">selecciona region</label>
+            <select id="region">
+                <option value="SA">sudamerica</option>
+                <option value="EU" selected>europa</option>
+                <option value="AS" disabled>asia</option>
+            </select>
+          </div>
+          <div>
+            <label for="mensaje">mensaje de bienvenida</label>
+            <textarea id="mensaje" rows="5" cols="6"></textarea>
+          </div>
+    </form>
+</body>
+</html>
